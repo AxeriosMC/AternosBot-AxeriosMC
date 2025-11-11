@@ -1,0 +1,2 @@
+# AternosBot-AxeriosMC
+Aternos Botu
